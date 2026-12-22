@@ -1,0 +1,20 @@
+[
+    {
+        "Customer_ID": 101,
+        "Name": "Ravi",
+        "Age": 25,
+        "Salary": 25000
+    },
+    {
+        "Customer_ID": 102,
+        "Name": "Priya",
+        "Age": 30,
+        "Salary": 35000
+    },
+    {
+        "Customer_ID": 103,
+        "Name": "Anu",
+        "Age": 24,
+        "Salary": 28000
+    }
+]
